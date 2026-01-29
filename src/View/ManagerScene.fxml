@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Button?>
+
+<VBox prefHeight="400" prefWidth="400" spacing="20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.ManagerScene">
+    <Button onAction="#addPerson" text="Add Employee"/>
+    <Button onAction="#vaccinesButton" text="Vaccines"/>
+    <Button onAction="#backToStartScreen" text="Log out"/>
+</VBox>

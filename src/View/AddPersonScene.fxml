@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Button?>
+
+<VBox prefHeight="300" prefWidth="300" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.AddPersonScene">
+   <Label text="Type:"/>
+   <ChoiceBox fx:id="typeOfEmployee" />
+   <Label text="Name:"/>
+   <TextField fx:id="nameArea" onKeyTyped="#nameAreaOnKeyTyped" promptText="Name"/>
+   <Label text="ID:"/>
+   <TextField fx:id="idArea" onKeyTyped="#idAreaOnKeyTyped" promptText="ID (must be a number)"/>
+   <Button onAction="#addButtonPushed" text="Add"/>
+   <Button onAction="#closeButtonPushed" text="Close"/>
+</VBox>

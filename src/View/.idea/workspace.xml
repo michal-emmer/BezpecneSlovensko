@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="BranchesTreeState">
+    <expand>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="LOCAL_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+      <path>
+        <item name="ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="REMOTE_ROOT" type="e8cecc67:BranchNodeDescriptor" />
+        <item name="GROUP_NODE:master" type="e8cecc67:BranchNodeDescriptor" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="62e653d9-6e92-4024-ac79-2b7e237ed114" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/../Managers/GeneralManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Managers/GeneralManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Managers/Manager.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Managers/Manager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Managers/ManufactureManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Managers/ManufactureManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Managers/ResearchManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Managers/ResearchManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Managers/TestingManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Managers/TestingManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Products/Pfizer.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Products/Pfizer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Products/RNA_Vaccine.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Products/RNA_Vaccine.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Products/Sputnik.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Products/Sputnik.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Products/Vaccine.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Products/Vaccine.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Products/VectorVaccine.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Products/VectorVaccine.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resources/M_RNA.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Resources/M_RNA.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resources/SpikeProtein.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Resources/SpikeProtein.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Resources/Syringe.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Resources/Syringe.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Workers/Biochemist.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Workers/Biochemist.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Workers/Medic.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Workers/Medic.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Workers/Scientist.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Workers/Scientist.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Workers/Worker.java" beforeDir="false" afterPath="$PROJECT_DIR$/../Model/Workers/Worker.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../sample/sample.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../sample/sample.fxml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectId" id="1qegQ7P5XvhSvDY4dFUQDJZgfTj" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="62e653d9-6e92-4024-ac79-2b7e237ed114" name="Default Changelist" comment="" />
+      <created>1617445451097</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1617445451097</updated>
+      <workItem from="1617445452804" duration="19000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="549" y="167" key="FileChooserDialogImpl" timestamp="1617445468425">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="549" y="167" key="FileChooserDialogImpl/0.0.1536.824/1920.0.1920.1160@0.0.1536.824" timestamp="1617445468425" />
+  </component>
+</project>
